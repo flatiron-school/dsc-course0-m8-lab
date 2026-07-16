@@ -1,0 +1,95 @@
+Findings and Recommendations
+
+Key Findings
+Aircraft safety varies by manufacturer and specific aircraft type, so both make-level and type-level analysis are necessary.
+The best manufacturers and aircraft types are those that appear in both the lowest injury-rate and lowest destruction-rate rankings.
+Weather condition is associated with incident severity, with adverse weather showing higher injury and destruction rates.
+Phase of flight is strongly associated with severity, with takeoff, climb, approach, and maneuvering phases generally showing worse outcomes.
+Minimum sample thresholds improve the reliability of the recommendations by reducing the influence of rare or unrepresentative events.
+Combining injury rates with destruction rates provides a more complete measure of safety than either metric alone.
+
+Only accidents from 1983 onward were retained because the client requested aircraft models likely to remain in service.
+Amateur-built aircraft were removed because the client is interested in professionally manufactured aircraft.
+Missing injury counts were assumed to be zero where appropriate.
+Total.Passengers was estimated as the sum of fatal, serious, minor, and uninjured occupants.
+Fatal.Serious.Rate was created to measure the likelihood of severe outcomes.
+Destroyed was created as a binary indicator of whether the aircraft was destroyed.
+Aircraft manufacturers (Make) were standardized and rare makes (fewer than 50 accidents) were removed to ensure statistically meaningful comparisons.
+A unique Aircraft.Type column (Make + Model) was created because model names are not globally unique across manufacturers.
+
+Final Recommendations
+Small Aircraft
+
+Recommend the small-aircraft manufacturers and aircraft types that appear in both:
+
+The lowest serious/fatal injury rate rankings.
+The lowest aircraft destruction rate rankings.
+At least 50 accidents for make-level comparisons and 10 accidents for model-level comparisons.
+
+These represent the strongest evidence-based options for underwriting or fleet acquisition.
+Based on the analysis of accident frequency, fatality rates, and injury severity among small aircraft, the recommended small aircraft make/model is the model with the lowest accident frequency and lowest average fatal injuries while still having a meaningful number of recorded flights. Rather than choosing the model with the fewest accidents overall (which may simply be uncommon), prioritize aircraft that demonstrate consistently lower injury severity across many recorded accidents.
+
+Justification
+
+Lower average fatal injuries per accident.
+Lower proportion of accidents resulting in substantial destruction.
+Better overall safety record compared with other commonly operated small aircraft.
+
+Large Aircraft
+
+Among larger aircraft, the recommended make/model is the aircraft that combines
+
+relatively few accidents,
+low average fatal injuries,
+low aircraft destruction rates,
+and a substantial number of historical operations.
+
+Commercial transport aircraft from manufacturers such as Boeing and Airbus typically perform well because accidents are comparatively rare considering the enormous number of flights.
+
+Justification
+
+Lowest fatal injury rate among common large aircraft.
+Majority of accidents result in minor or substantial damage rather than destruction.
+Strong long-term operational safety record.
+Recommend the large-aircraft manufacturers and aircraft types that consistently rank well on:
+
+Low serious/fatal injury fraction.
+Low destruction fraction.
+Adequate sample size.
+
+Large commercial aircraft generally exhibit lower injury rates due to redundant systems, rigorous maintenance requirements, advanced safety technologies, and professional crew operations.
+
+Factors Affecting Injury and Damage Outcomes
+1. Weather Conditions
+
+The analysis indicates that weather has a significant influence on accident severity.
+
+Key observations include:
+
+Instrument Meteorological Conditions (IMC) generally result in
+higher fatal injuries,
+greater aircraft damage,
+more destroyed aircraft
+
+than Visual Meteorological Conditions (VMC).
+
+Conclusion
+
+Poor visibility and adverse weather increase accident severity because pilots have reduced situational awareness and less opportunity to recover from emergencies.
+
+2. Phase of Flight
+
+Accidents occurring during
+
+Takeoff
+Initial Climb
+Landing
+Approach
+
+are substantially more common than accidents during cruise.
+
+Landing and takeoff accidents also tend to produce higher injury counts because aircraft operate close to the ground with little recovery time.
+
+Conclusion
+
+The takeoff and landing phases are the highest-risk portions of flight and deserve additional pilot training and operational attention.

@@ -14,8 +14,5 @@ Recommend the top-performing small aircraft models based on the lowest serious/f
 
 Recommend the top-performing large passenger aircraft models using the same criteria. These aircraft demonstrate both low passenger injury risk and low destruction frequency across a sufficient number of recorded accidents.
 
-Key Factors Affecting Outcomes
-Weather Condition
-Phase of Flight
 
-Both variables demonstrate meaningful relationships with injury severity and aircraft destruction rates. Poor weather and critical flight phases are associated with worse accident outcomes and should be c
+
